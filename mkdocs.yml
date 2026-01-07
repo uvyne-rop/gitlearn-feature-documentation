@@ -1,0 +1,24 @@
+site_name: GitLearn Documentation
+site_description: Learn Git, GitHub, and DevOps through hands-on practice
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Product Overview: product-overview.md
+  - User Roles & Access: user-roles.md
+  - Authentication & Accounts: authentication.md
+  - Learning Paths: learning-paths.md
+  - Lessons System: lessons.md
+  - Interactive Git Playground: git-playground.md
+  - Challenges & Quests: challenges.md
+  - Projects & Capstone Work: projects.md
+  - Gamification System: gamification.md
+  - Community Features: community.md
+  - Progress Tracking & Analytics: progress-tracking.md
+  - Notifications System: notifications.md
+  - Admin Dashboard: admin-dashboard.md
+  - AI assisted learning: ai-assisted-learning.md
+  - Non-Functional Requirements: non-functional.md
+  - Tech Stack: tech-stack.md
+  - Future Enhancements: future-enhancements.md
